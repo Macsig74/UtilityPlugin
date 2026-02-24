@@ -1,0 +1,32 @@
+name: UtilityPlugin
+version: 1.0.0
+main: fr.utility.UtilityPlugin
+api-version: '1.21'
+author: VotreNom
+description: Plugin utilitaire optimisé pour Folia (Multithreading)
+folia-supported: true
+
+commands:
+  store:
+    description: Ouvre le menu de la boutique
+    aliases: [boutique, shop]
+  discord:
+    description: Ouvre le menu Discord
+  media:
+    description: Ouvre le menu des réseaux sociaux
+    aliases: [reseaux, social]
+
+  soutien:
+    description: Explique comment obtenir grade soutien
+    aliases: [ soutien ]
+  regles:
+    description: Ouvre le menu des règles
+  rules:
+    description: Opens the rules menu
+
+
+
+permissions:
+  utility.report.notify:
+    description: Recevoir les notifications de reports
+    default: op

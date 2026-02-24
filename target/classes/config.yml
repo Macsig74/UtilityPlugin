@@ -1,0 +1,64 @@
+# ========================================
+# Configuration du Plugin Utility
+# ========================================
+
+# Paramètres généraux
+settings:
+  date-format: "dd/MM/yyyy HH:mm"
+  link-cooldown-message: "&c⚠ Veuillez patienter avant de cliquer à nouveau sur un lien !"
+  blocked-chat-alert: "&c⚠ Vous parlez trop vite !"
+
+# Configuration de la commande /store
+store:
+  url: "store.aotsmp.net"
+  gui-title: "&6&lBOUTIQUE"
+  item:
+    material: "EMERALD"
+    name: "&6&lBoutique du serveur"
+    lore: "&7Cliquez pour visiter\n&7notre boutique en ligne!\n&e\n&6&l> &e&nstore.aotsmp.net"
+
+# Configuration de la commande /discord
+discord:
+  url: "discord.gg/aotsmp"
+  gui-title: "&9&lDISCORD"
+  item:
+    material: "BLUE_BANNER"
+    name: "&9&lServeur Discord"
+    lore: "&7Rejoignez notre communauté!\n&7\n&b&lLien: &fdiscord.gg/aotsmp\n&7\n&7Plus de 1000 membres!"
+
+# Configuration de la commande /media
+media:
+  gui-title: "&c&lMEDIA"
+  item:
+    material: "COMPASS"
+    name: "&c&lNos Réseaux Sociaux"
+    lore: "&7Suivez-nous sur:\n&7\n&c❤ YouTube: &f/VotreChaine\n&b🐦 Twitter: &f@VotreCompte\n&d📷 Instagram: &f@VotreCompte\n&a💬 TikTok: &f@VotreCompte"
+
+soutien:
+  gui-title: "&c&lSOUTIENS"
+  item:
+    material: "TOTEM_OF_UNDYING"
+    name: "&c&lObtenir le Role Soutien"
+    lore:
+      - ""
+      - "&7Pour obtenir ce grade :"
+      - "&8» &fBio Discord : &d&ndiscord.gg/aotsmp"
+      - "&8» &fAction : &eFaire un ticket sur le Discord"
+      - ""
+      - "&c&oMerci de faire vivre le projet !"
+# Configuration des règles
+regles:
+  gui-title: "&a&lRÈGLES DU SERVEUR"
+  item:
+    material: "BOOK"
+    name: "&a&lRègles du serveur"
+    lore: "&7Respectez ces règles:\n&7\n&61. &fRespecter tous les joueurs\n&62. &fPas de triche/hack\n&63. &fPas de spam dans le chat\n&64. &fPas de pub pour d'autres serveurs\n&65. &fRespectez le staff"
+
+# Configuration du système de report
+report:
+  enabled: true
+  discord-webhook: "http://localhost:3000/webhook/report"
+  messages:
+    success: "&a✓ Votre report a été envoyé avec succès!"
+    error: "&c✗ Erreur lors de l'envoi du report. Contactez un administrateur."
+    usage: "&cUtilisation: &f/report <joueur> <raison>"
